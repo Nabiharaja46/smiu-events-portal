@@ -1,26 +1,32 @@
 # SMIU Events Portal
 
-Responsive front-end group project built with HTML5, CSS3, Bootstrap 5.3.3, Bootstrap Icons and Vanilla JavaScript.
+A responsive, frontend-only university events and student societies web portal built for **Sindh Madressatul Islam University (SMIU)**.
 
-## Pages
-- Home: `index.html`
-- Events: `events.html` (10 sample events, working title search and category filter)
-- Event Details: `event-details.html` (accordion and registration modal)
-- Societies: `societies.html` (8 sample societies and join modal)
-- Registration: `register.html` (client-side validation)
-- Contact: `contact.html` (contact form and team placeholders)
+## Live & Repository Links
+- **GitHub Repository:** https://github.com/Nabiharaja46/smiu-events-portal
 
-## Run
-Open `index.html` in a browser, or use the VS Code Live Server extension.
+## Technologies Used
+- **HTML5** – Semantic structure across six interconnected pages
+- **CSS3** – Custom styling (`css/style.css`) with responsive media queries and CSS variables
+- **Bootstrap 5.3.3 & Bootstrap Icons** – Responsive grid, sticky navbar, hero/carousel, cards, modals, and form validation
+- **Vanilla JavaScript (ES6)** – Live search, category filtering, society modal pre-selection, and interactive form feedback (`js/main.js`)
+- **Git & GitHub** – Branching workflow, conflict resolution, and version control
 
-## Before submission
-Replace sample team names, roll numbers, GitHub usernames, photos, contact details and event information with verified group information. The forms are front-end demos and do not send/store data. Check all dates and official details with SMIU.
+## Website Pages
+1. `index.html` – Home page with hero banner, featured events carousel, upcoming events cards, benefits, and campus stats
+2. `events.html` – Full events directory with real-time search bar and category filter
+3. `event-details.html` – Detailed event schedule, venue, and registration call-to-action
+4. `societies.html` – Student societies directory with interactive "Join Society" modal
+5. `register.html` – Event registration form with client-side validation and confirmation alert
+6. `contact.html` – Student Affairs contact details and validated inquiry form
 
-## GitHub collaboration
-Create one repository and invite all members and instructor `Hassan-Raza0`. Each student should work on their own feature branch, commit meaningful changes, open a pull request, review a teammate's pull request and document an actual merge conflict resolution in this README. Do not claim these steps are complete until your team performs them.
+## Team & Contribution Breakdown
+- **Nabiha Raja Mahfooz (BSE-24S-036)** – Home page (`index.html`), responsive UI/CSS (`css/style.css`), broken asset fixes across pages, JavaScript interactions & form validation testing, end-to-end page linking/QA, GitHub repository setup, branching, merge conflict resolution, and `README.md` documentation.
 
-## Team
-- Member 1: add full name, roll number, GitHub username and responsibilities
-- Member 2: add full name, roll number, GitHub username and responsibilities
-- Member 3: add full name, roll number, GitHub username and responsibilities
-## Main Note: Main branch documentation update
+## Git Branching & Merge Conflict Documentation
+To demonstrate collaborative Git workflow and conflict resolution:
+1. Created a feature branch `feature/docs-update` from `main` and committed a documentation update (`c9172c4`).
+2. Switched back to `main` and committed a conflicting change on the same line of `README.md` (`ea8419c`).
+3. Merged `feature/docs-update` into `main` (`git merge feature/docs-update`), triggering:
+   `CONFLICT (content): Merge conflict in README.md`
+4. Resolved the conflict by removing the `<<<<<<< HEAD`, `=======`, and `>>>>>>> feature/docs-update` conflict markers, finalizing the complete project documentation in `README.md`, staging the resolved file (`git add README.md`), and committing the merge resolution.
